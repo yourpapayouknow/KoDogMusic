@@ -20,6 +20,7 @@ qrcode.workspace = true
 image.workspace = true
 
 [build-dependencies]
+embed-resource = "3"
 slint-build.workspace = true
 
 [dev-dependencies]
